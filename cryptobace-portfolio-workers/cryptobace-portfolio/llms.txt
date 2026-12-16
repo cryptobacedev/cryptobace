@@ -1,0 +1,20 @@
+# cryptobace
+
+> cryptobace (slogan: Be Ace) builds web apps and AI chatbots, automates repetitive work, and grows online communities from zero. Based in Nigeria, working with clients worldwide.
+
+## Services
+- AI chatbots and automation (English, Pidgin, Yoruba, Igbo, Hausa), from ₦250,000 or $500 per bot
+- Websites and web apps (JavaScript and Java)
+- Community building and crypto moderation (Telegram)
+- SEO, Facebook and Telegram ads, email marketing, graphic design
+
+## Featured work
+- [Nadia Gist 247](https://www.nadiagist247.com): Nigerian news and entertainment site with an AI chatbot, games and tools
+- [Nadia Solver NG](https://nadiasolver.com): study help for Nigerian students, schools and tutors
+- [Nadia AI](https://www.nadiagist247.com/p/gist-with-nadia.html): multilingual AI assistant
+
+## Contact
+- Portfolio: https://cryptobace.eliteking1262.workers.dev/
+- Email: cryptobace001@gmail.com
+- Telegram: https://t.me/Yalex1262
+- Payment: 50% deposit, naira or dollars
